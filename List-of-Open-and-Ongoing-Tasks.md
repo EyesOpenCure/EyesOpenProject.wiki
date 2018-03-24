@@ -17,3 +17,5 @@ Here is a running list of tasks that need more people working on them.  Any cont
 * Electroretinogram design
 * Subretinal injection apparatus design
 * Protein manufacturing process
+## Economics
+* Market analysis/ investor relations
