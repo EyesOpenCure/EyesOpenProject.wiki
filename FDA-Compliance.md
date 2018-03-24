@@ -1,4 +1,4 @@
-# Public Outreach
+# FDA Compliance
 ## Overview
 Regulatory approval is a major part of drug development.  Every step of the Eyes Open Project's work will need to meed strict FDA guidelines if EYS is going to be trialled in humans.  Understanding these guidelines is absolutely essential.
 
