@@ -1,0 +1,19 @@
+# Want to get involved?
+Here is a running list of tasks that need more people working on them.  Any contribution, no matter how small, would be a huge help!
+
+## General
+* Marketing materials and branding
+* Public outreach campaign
+* FDA compliance
+## Bio/Medicine/Chem
+* Delivery vehicle formulation
+* Protein manufacturing process
+* Animal model gene knockout
+## Math/Physics/CS
+* Gene distance calculations/ comparative genomics
+* Predicted dose range confidence interval
+* Pharmokinetic finite element modelling
+## Engineering
+* Electroretinogram design
+* Subretinal injection apparatus design
+* Protein manufacturing process
