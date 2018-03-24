@@ -2,9 +2,9 @@
 Here is a running list of tasks that need more people working on them.  Any contribution, no matter how small, would be a huge help!
 
 ## General
-* Marketing materials and branding
-* Public outreach campaign
-* FDA compliance
+* [Marketing materials and branding](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Marketing)
+* [Public outreach campaign](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Public-Outreach)
+* [FDA compliance](https://github.com/EyesOpenCure/EyesOpenProject/wiki/FDA-Compliance)
 ## Bio/Medicine/Chem
 * Delivery vehicle formulation
 * Protein manufacturing process
