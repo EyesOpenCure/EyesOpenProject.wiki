@@ -1,1 +1,3 @@
-Welcome to the EyesOpenProject wiki!
+Welcome to the Eyes Open Project wiki!  We are working on a protein replacement therapy for treating both retinitis pigmentosa type 25 and other types of acquired retinal injuries.
+
+If you would like to learn more, please read our [whitepaper]().  If you would like to contribute, consider looking at our [list of open tasks](https://github.com/EyesOpenCure/EyesOpenProject/wiki/List-of-Open-and-Ongoing-Tasks).
