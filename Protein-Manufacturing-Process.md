@@ -1,9 +1,9 @@
 # Protein Manufacturing Process
 ## Overview
-This task concerns the logistics of EYS synthesis in cell cultures and its subsequent purification.  This is going to be inherently interdisciplinary, and will involve the biology of protein synthesis combined with the design of the bioreactor and filtration apparatuses.  The bio team will need to work with the engineering team to ensure proper life support for the cell culture.
+This task concerns the logistics of EYS synthesis in cell cultures and its subsequent purification.  This is going to be inherently interdisciplinary, and will involve the biology of protein synthesis combined with the engineering of the bioreactor and filtration apparatuses.  The bio team will need to work with the engineering team to ensure proper life support for the cell culture.
 
 ## Desired final product
-A process diagram overviewing the different steps for producing purified EYS, from cell expression to filtration.  Also, a bill of materials with a list of suppliers, as well designs for any custom components, is important.
+A process diagram overviewing the different steps for producing purified EYS, from cell expression to filtration.  Also it's important to have a bill of materials with a list of suppliers, as well designs for any custom components.
 
 The cultures must use "serum-free" growth media containing no animal products in order to meet regulatory requirements.  An HEK293 expression system should be used in order to provide proper EYS glycosylation unless a justification can be provided for using a different cell line.  Preclinical animal trials will only need a few milligrams of pure protein, but the process should be scalable up to producing several grams of EYS.
 
