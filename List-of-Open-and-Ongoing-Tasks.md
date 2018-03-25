@@ -10,7 +10,7 @@ Here is a running list of tasks that need more people working on them.  Any cont
 * [Protein manufacturing process](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Protein-Manufacturing-Process)
 * Animal model gene knockout
 ## Math/Physics/CS
-* Gene distance calculations/ comparative genomics
+* [Gene distance calculations/ comparative genomics](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Comparative-Genomics)
 * Predicted dose range confidence interval
 * Pharmokinetic finite element modelling
 ## Engineering
