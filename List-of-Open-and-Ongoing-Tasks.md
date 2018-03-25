@@ -6,7 +6,7 @@ Here is a running list of tasks that need more people working on them.  Any cont
 * [Public outreach campaign](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Public-Outreach)
 * [FDA compliance](https://github.com/EyesOpenCure/EyesOpenProject/wiki/FDA-Compliance)
 ## Bio/Medicine/Chem
-* Delivery vehicle formulation
+* [Delivery vehicle formulation](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Delivery-Vehicle-Formulation)
 * Protein manufacturing process
 * Animal model gene knockout
 ## Math/Physics/CS
