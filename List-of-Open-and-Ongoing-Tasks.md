@@ -7,7 +7,7 @@ Here is a running list of tasks that need more people working on them.  Any cont
 * [FDA compliance](https://github.com/EyesOpenCure/EyesOpenProject/wiki/FDA-Compliance)
 ## Bio/Medicine/Chem
 * [Delivery vehicle formulation](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Delivery-Vehicle-Formulation)
-* Protein manufacturing process
+* [Protein manufacturing process](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Protein-Manufacturing-Process)
 * Animal model gene knockout
 ## Math/Physics/CS
 * Gene distance calculations/ comparative genomics
@@ -16,6 +16,6 @@ Here is a running list of tasks that need more people working on them.  Any cont
 ## Engineering
 * Electroretinogram design
 * Subretinal injection apparatus design
-* Protein manufacturing process
+* [Protein manufacturing process](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Protein-Manufacturing-Process)
 ## Economics
 * Market analysis/ investor relations
