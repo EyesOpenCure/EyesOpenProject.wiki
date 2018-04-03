@@ -14,8 +14,8 @@ Here is a running list of tasks that need more people working on them.  Any cont
 * Predicted dose range confidence interval
 * Pharmokinetic finite element modelling
 ## Engineering
-* Electroretinogram design
+* [Electroretinogram design](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Electroretinogram-Design)
 * Subretinal injection apparatus design
 * [Protein manufacturing process](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Protein-Manufacturing-Process)
 ## Economics
-* Market analysis/ investor relations
+* [Market analysis/ investor relations](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Economic-Market-Analysis)
