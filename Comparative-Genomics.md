@@ -1,4 +1,5 @@
-# Protein Manufacturing Process
+# Comparative Genomics
+
 ## Overview
 EYS is a recently discovered protein and is not fully understood.  This task involves trying to better estimate the properties of EYS by comparing it to related, but more well understood, genes like perlecan and agrin.  It would also be useful to compare EYS's alternate splicings to one another to see how significantly they may differ in function.  Finally, comparing human EYS to zebrafish EYS and fruit fly EYS would also be helpful.  This task will involve some programming to calculate the [Levenshtein edit distances](https://en.wikipedia.org/wiki/Edit_distance) between EYS and its related genes.
 
