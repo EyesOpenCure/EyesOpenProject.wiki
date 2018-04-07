@@ -5,6 +5,7 @@ If you would like to learn more, please read our [whitepaper]() or hop on our [S
 # TODO
 ### the following must be completed *before* crowdfunding
 #### (proceed when list is empty)
+* verify prominin human-zebrafish prominin compatibility
 * fully cited whitepaper
 * review by experts
 * Genscript quotes for isoforms 2/4
