@@ -9,7 +9,7 @@ If you would like to learn more, please read our [whitepaper]() or hop on our [S
 * fully cited whitepaper
 * review by experts
 * Genscript quotes for isoforms 2/4
-* bill of materials for all >$200 items
+* [bill of materials for all >$200 items](https://github.com/EyesOpenCure/EyesOpenProject/wiki/Logistics)
 * website text
 * SVG traceovers of relevant EYS-related imagery
 * wiki pages for the following (citations not necessary, refer to whitepaper)
